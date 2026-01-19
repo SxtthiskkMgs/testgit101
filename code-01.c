@@ -1,6 +1,7 @@
 #include <stdio.h>
 
 int main() {
-    printf("HEllo\n");
+    char text[] = "Hello Git in C";
+    printf("%s\n", text);
     return 0;
 }
